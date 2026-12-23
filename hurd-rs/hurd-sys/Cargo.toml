@@ -1,0 +1,8 @@
+[package]
+name = "hurd-sys"
+version = "0.1.0"
+edition = "2024"
+description = "Declaraciones FFI crudas de GNU Mach y del Hurd"
+
+[dependencies]
+libc = "0.2.175"
