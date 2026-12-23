@@ -1,0 +1,5 @@
+[workspace]
+members = ["hurd-sys", "hurd-rs"]
+resolver = "3"
+
+
